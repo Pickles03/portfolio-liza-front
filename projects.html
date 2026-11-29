@@ -88,26 +88,38 @@
                         </article>
 
                         <article class="card project-card reveal spotlight-panel vertical-project">
-                            <div class="project-carousel portrait">
-                                <div class="carousel-slide">
-                                    <i class="fa-solid fa-mobile-screen"></i>
-                                    <span>Preview coming soon</span>
+                            <div class="project-carousel portrait" data-carousel>
+                                <div class="carousel-track">
+                                    <div class="carousel-slide"><video src="imgs/BorrowedSightTitle.mp4" muted loop autoplay preload="metadata" playsinline></video></div>
+                                    <div class="carousel-slide"><img src="imgs/BorrowedSightRoom.webp" alt="Borrowed Sight: moonlight through the bedroom window at night" loading="lazy"></div>
+                                    <div class="carousel-slide"><video src="imgs/BorrowedSightGameplay1.mp4" muted loop preload="metadata" playsinline></video></div>
+                                    <div class="carousel-slide"><video src="imgs/BorrowedSightGameplay2.mp4" muted loop preload="metadata" playsinline></video></div>
+                                </div>
+                                <button class="carousel-btn prev" type="button" aria-label="Previous slide"><i class="fa-solid fa-chevron-left"></i></button>
+                                <button class="carousel-btn next" type="button" aria-label="Next slide"><i class="fa-solid fa-chevron-right"></i></button>
+                                <div class="carousel-dots">
+                                    <button class="dot active" type="button" aria-label="Go to slide 1"></button>
+                                    <button class="dot" type="button" aria-label="Go to slide 2"></button>
+                                    <button class="dot" type="button" aria-label="Go to slide 3"></button>
+                                    <button class="dot" type="button" aria-label="Go to slide 4"></button>
                                 </div>
                             </div>
-                            <div class="card-tag">Unity &middot; In Development</div>
-                            <h3>Borrowed Sight</h3>
-                            <div class="chip-row">
-                                <span class="chip">Unity</span>
-                                <span class="chip">C#</span>
-                                <span class="chip">Mobile</span>
-                            </div>
-                            <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-2">
-                                <span>Details</span>
-                                <i class="fa-solid fa-chevron-down"></i>
-                            </button>
-                            <div class="details-panel" id="details-2">
-                                <div class="details-inner">
-                                    <p>First-person mobile horror game. The player survives four nights in a bedroom by following increasingly strange rules... no combat, just observation and restraint.</p>
+                            <div class="project-info">
+                                <div class="card-tag">Unity &middot; In Development</div>
+                                <h3>Borrowed Sight</h3>
+                                <div class="chip-row">
+                                    <span class="chip">Unity</span>
+                                    <span class="chip">C#</span>
+                                    <span class="chip">Mobile</span>
+                                </div>
+                                <button class="details-toggle" type="button" aria-expanded="false" aria-controls="details-2">
+                                    <span>Details</span>
+                                    <i class="fa-solid fa-chevron-down"></i>
+                                </button>
+                                <div class="details-panel" id="details-2">
+                                    <div class="details-inner">
+                                        <p>First-person mobile horror game. The player survives four nights in a bedroom by following increasingly strange rules... no combat, just observation and restraint.</p>
+                                    </div>
                                 </div>
                             </div>
                         </article>

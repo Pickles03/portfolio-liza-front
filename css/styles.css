@@ -1301,3 +1301,54 @@ footer{
         text-align: center;
     }
 }
+
+/* ===== Vertical (mobile-game) project cards ===== */
+
+/* Phones (no spotlight): bigger preview, less padding around it */
+@media (max-width: 767px){
+    .project-card.vertical-project{
+        padding: 1.2rem 1.2rem 1.6rem;
+    }
+
+    .project-card.vertical-project .project-carousel.portrait{
+        width: min(100%, 320px, calc(72vh * 9 / 19.5));
+        max-width: none;
+        margin-bottom: 1.4rem;
+    }
+}
+
+/* Tablets (spotlight, stacked): taller card so the preview can grow */
+.spotlight-scroll.spotlight-active .project-card.vertical-project{
+    width: min(90vw, 440px);
+    max-height: 88vh;
+    padding-top: 1.1rem;
+}
+
+.spotlight-scroll.spotlight-active .project-card.vertical-project .project-carousel.portrait{
+    height: min(780px, calc(88vh - 15rem));
+    max-width: none;
+    margin-bottom: 1.2rem;
+}
+
+/* Desktop (spotlight, side by side): phone preview beside the text */
+@media (min-width: 996px){
+    .spotlight-scroll.spotlight-active .project-card.vertical-project{
+        width: min(90vw, 880px);
+        display: flex;
+        align-items: center;
+        gap: 2.8rem;
+        padding-top: 2rem;
+    }
+
+    .spotlight-scroll.spotlight-active .project-card.vertical-project .project-carousel.portrait{
+        flex: 0 0 auto;
+        width: auto;
+        height: min(720px, 70vh);
+        margin: 0;
+    }
+
+    .spotlight-scroll.spotlight-active .project-card.vertical-project .project-info{
+        flex: 1;
+        min-width: 0;
+    }
+}
